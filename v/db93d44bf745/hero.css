@@ -49,7 +49,9 @@
  .hero .h-cta a{flex:1 1 100%}
  .hero .h-svc{grid-template-columns:repeat(2,minmax(0,1fr))}
  .hero .h-svc a{padding:.85rem .9rem;border-radius:14px}
- .ciel{min-height:100svh}
- .ciel .h-sky{object-position:70% 40%}
+ .ciel{padding-top:calc(44svh + 1rem)}
+ .ciel .h-sky{height:52svh;object-position:46% 50%;animation-duration:30s}
+ .ciel::after{background:linear-gradient(180deg,#05070d80 0,#05070d00 18%,#05070d00 30%,#05070d 52svh,#05070d 100%)}
+ .studio .h-stage{margin-top:1.2rem}
 }
 @media(prefers-reduced-motion:reduce){.studio .h-drone,.studio .h-floor,.ciel .h-sky{animation:none}}
